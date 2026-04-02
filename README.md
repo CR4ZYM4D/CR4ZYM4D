@@ -12,7 +12,7 @@
 
 ---
 <p align="center">
-<b>AI/ML Engineer focused on NLP, Transformer Based Models and MLOps — building accurate, reliable, and scalable modelsd and pipelines. </b>
+<b>AI/ML Engineer focused on NLP, Transformer Based Models and MLOps — building accurate, reliable, and scalable models and pipelines. </b>
 </p>
 
 
