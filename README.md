@@ -35,9 +35,9 @@
 
 **[TRACE](https://github.com/masoomprakhar/TRACE)** — Real-time traffic violation detection (YOLO11 + ByteTrack + EfficientNet), 0.86 mAP@0.5 on plate detection, 7 violation classes at ~2.4s/frame CPU inference. Live demo deployed on Railway.
 
-**[Kraftor](https://github.com/CR4ZYM4D/Kraftor)** — Production Kotlin app on a fully serverless AWS backend (Lambda, API Gateway, DynamoDB), AWS Bedrock content generation, JWT auth, Terraform IaC + GitHub Actions CI/CD.
+**[Kraftor](https://github.com/dakshsawhneyy/kodekalesh-2025)** — Production Kotlin app on a fully serverless AWS backend (Lambda, API Gateway, DynamoDB), AWS Bedrock content generation, JWT auth, Terraform IaC + GitHub Actions CI/CD.
 
-**[GPT-2](https://github.com/CR4ZYM4D/GPT-2)** — 125M-parameter GPT-2 pretrained from scratch on 40GB OpenWebText; custom decoder blocks, LoRA-style VRAM reduction (40%), DeepSpeed ZeRO Stage 1 distributed training.
+**[GPT-2](https://github.com/CR4ZYM4D/GPT)** — 125M-parameter GPT-2 pretrained from scratch on 40GB OpenWebText; custom decoder blocks, LoRA-style VRAM reduction (40%), DeepSpeed ZeRO Stage 1 distributed training.
 
 **[Agentic Research Assistant](https://github.com/CR4ZYM4D/Research-Agent)** — Multi-agent LLM pipeline (Planner/Researcher/Critic/Writer) via LangChain + LangGraph + Gemini API, 40% faster task completion vs. single-agent baseline.
 
